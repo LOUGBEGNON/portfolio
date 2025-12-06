@@ -1,0 +1,126 @@
+{
+  "home": {
+    "title": "Amedee Gbetoho LOUGBEGNON",
+    "nickname": "Amedee",
+    "subTitle": "Developer passionate about creating intelligent systems that combine computer vision, artificial intelligence, and software engineering to design sustainable, scalable, and meaningful solutions.",
+    "buttons": {
+      "starMe": "⭐ Star Me On Github"
+    }
+  },
+  "footer": {
+    "madeWithBy": "Made with ❤️ by {{name}}"
+  },
+  "skills": {
+    "dataScience": {
+      "title": "Data Science & AI",
+      "skills": [
+        "⚡ Development of highly scalable, production-ready models for various deep learning and statistical use cases",
+        "⚡ Experience working on computer vision and natural language processing (NLP) projects",
+        "⚡ Complex quantitative modeling for dynamic forecasting and time series analysis"
+      ]
+    },
+    "fullStack": {
+      "title": "Full Stack Development",
+      "skills": [
+        "⚡ Building responsive website front end using React-Redux",
+        "⚡ Developing mobile applications using Flutter, React Native and solo android apps using Kotlin",
+        "⚡ Creating application backend in Node, Express & Flask"
+      ]
+    },
+    "cloud": {
+      "title": "Cloud Infra-Architecture",
+      "skills": [
+        "⚡ Experience working on multiple cloud platforms",
+        "⚡ Hosting and maintaining websites on virtual machine instances along with integration of databases",
+        "⚡ Deploying deep learning models on cloud to use on mobile devices",
+        "⚡ Setting up streaming jobs from DB to Server or vice-versa on GCP and AWS"
+      ]
+    },
+    "design": {
+      "title": "UI/UX Design",
+      "skills": [
+        "⚡ Designing highly attractive user interface for mobile and web applications",
+        "⚡ Customizing logo designs and building logos from scratch",
+        "⚡ Creating the flow of application functionalities to optimize user experience"
+      ]
+    }
+  },
+  "education": {
+    "pageTitle": "Degrees Received",
+    "iiitk": {
+      "desc": [
+        "⚡ I have studied basic software engineering subjects like DS, Algorithms, DBMS, OS, CA, AI etc.",
+        "⚡ Apart from this, I have done courses on Deep Learning, Data Science, Cloud Computing and Full Stack Development.",
+        "⚡ I was selected for Merit cum Means Scholarship which is given to top 10% of students in college."
+      ]
+    },
+    "iu": {
+      "desc": [
+        "⚡ I have taken variety of courses related to Artificial Intelligence which correspond to Explainable AI, Graph Machine Learning, Computer Vision etc.",
+        "⚡ Apart from this, I have also done research assistantship. As part of it, I have worked on creating new algorithms in Graph ML and Network Science.",
+        "⚡ During my time at university, I was also associated with multimedia department."
+      ]
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "Work, Internship and Volunteership",
+    "description": "I have worked with many evolving startups as ML and DL Developer, Designer and Software Architect. I have also worked with some well established companies mostly as AI Developer.",
+    "sections": {
+      "work": {
+        "title": "Work",
+        "experiences": {
+          "0": { "description": "Improving ads ranking models on the core TikTok product. Experience working on modeling two-tower architectures like DeepFM, Wide & deep learning, etc." },
+          "1": { "description": "I am working on automating healthcare products. The projects involve automation for process improvements and for significantly enhancing the profits." },
+          "2": { "description": "I have created complete Android Application for locating Pub, Bar and beverage shops around you. I have also worked on implementation of algorithms for Face Detection, Text extraction from Image." },
+          "3": { "description": "I have changed the integration of the whole app from Google to Firebase. I learnt the efficient ways of Data communications like Retrofit, Eventbus etc." }
+        }
+      },
+      "internships": {
+        "title": "Internships",
+        "experiences": {
+          "0": { "description": "Building new features on the backend recommendation system, specifically ranking algorithms for Ads that touch hundreds of millions of people around the world." },
+          "1": { "description": "I have worked on project of predicting freight rates based on previous data. There were two objectives: (1) To build a forecasting engine to predict daily freight rates. (2) To embed feature in the model which can explain the seasonal major changes in freight rate based on regions and locations." },
+          "2": { "description": "This is financial Solution Company. I have made Supervised Learning model for the company which can perform time series analysis on Stock price data for 32 companies." }
+        }
+      },
+      "volunteerships": {
+        "title": "Volunteerships",
+        "experiences": {
+          "0": { "description": "Explore Machine Learning (ML) is a Google-sponsored program for university students to get started with Machine Learning." },
+          "1": { "description": "Microsoft Student Partner is a program for university students to lead the awareness and use of Cloud especially Azure tools in the development of their projects and startups." },
+          "2": { "description": "My responsibility for this program was to create opensource environment in college and in the city. We have organised multiple hackathons on the problems collected by ordinary people from Kurnool city." },
+          "3": { "description": "We have well established developer club in college which is directly associated with Google Developers. We have developed many interdisciplinary projects under the membership of this club." },
+          "4": { "description": "I am actively contributing to many opensource projects. I have contributed to projects of organisations like Tensorflow, Uber, Facebook, Google, Scikit-learn, Kiwix, Sympy, Python, NVLabs, Fossasia, Netrack, Keras etc." }
+        }
+      }
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "description": "My projects makes use of vast variety of latest technology tools. My best experience is to create Data Science projects and deploy them to web applications using cloud infrastructure."
+  },
+  "publications": {
+    "title": "Publications",
+    "description": "Some of my published Articles, Blogs and Research."
+  },
+  "contact": {
+    "contactSection": {
+      "title": "Contact Me",
+      "description": "I am available on almost every social media. You can message me, I will reply within 24 hours. I can help you with ML, AI, React, Android, Cloud and Opensource Development."
+    },
+    "blogSection": {
+      "title": "Blogs",
+      "subtitle": "I like to document some of my experiences in professional career journey as well as some technical knowledge sharing."
+    },
+    "addressSection": {
+      "title": "Address"
+    }
+  },
+  "certifications": {
+    "pageTitle": "Certifications"
+  },
+  "common": {
+    "visitWebsite": "Visit Website"
+  }
+}

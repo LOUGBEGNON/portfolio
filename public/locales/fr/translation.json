@@ -1,0 +1,126 @@
+{
+  "home": {
+    "title": "Amédée Gbêtoho LOUGBEGNON",
+    "nickname": "Amédée",
+    "subTitle": "Développeur passionné par la création de systèmes intelligents, alliant vision par ordinateur, intelligence artificielle et ingénierie logicielle pour concevoir des solutions durables, évolutives et porteuses de sens.",
+    "buttons": {
+      "starMe": "⭐ Ajoutez une étoile sur GitHub"
+    }
+  },
+  "footer": {
+    "madeWithBy": "Créé avec ❤️ par {{name}}"
+  },
+  "skills": {
+    "dataScience": {
+      "title": "Science des données et IA",
+      "skills": [
+        "⚡ Développement de modèles hautement évolutifs et prêts pour la production pour divers cas d'utilisation en apprentissage profond et en statistiques",
+        "⚡ Expérience de travail sur des projets de vision par ordinateur et de traitement automatique du langage naturel (TALN)",
+        "⚡ Modélisation quantitative complexe pour la prévision dynamique et l'analyse des séries temporelles"
+      ]
+    },
+    "fullStack": {
+      "title": "Développement Full Stack",
+      "skills": [
+        "⚡ Création d’interfaces web responsives avec React-Redux",
+        "⚡ Développement d’applications mobiles avec Flutter, React Native et applications Android natives en Kotlin",
+        "⚡ Développement de backends avec Node, Express & Flask"
+      ]
+    },
+    "cloud": {
+      "title": "Infrastructure Cloud",
+      "skills": [
+        "⚡ Expérience sur plusieurs plateformes cloud",
+        "⚡ Hébergement et maintenance de sites web sur des machines virtuelles avec intégration de bases de données",
+        "⚡ Déploiement de modèles d’apprentissage profond sur le cloud pour les utiliser sur mobile",
+        "⚡ Configuration de flux de données entre bases de données et serveurs sur GCP et AWS"
+      ]
+    },
+    "design": {
+      "title": "Design UI/UX",
+      "skills": [
+        "⚡ Conception d’interfaces utilisateur très attrayantes pour applications web et mobiles",
+        "⚡ Personnalisation et création de logos à partir de zéro",
+        "⚡ Création de parcours utilisateurs pour optimiser l’expérience"
+      ]
+    }
+  },
+  "education": {
+    "pageTitle": "Diplômes obtenus",
+    "iiitk": {
+      "desc": [
+        "⚡ J’ai étudié les bases du génie logiciel : structures de données, algorithmes, bases de données, systèmes d’exploitation, architecture des ordinateurs, IA, etc.",
+        "⚡ J’ai également suivi des cours sur l’apprentissage profond, la science des données, le cloud computing et le développement full stack.",
+        "⚡ J’ai été sélectionné pour une bourse d’excellence attribuée aux 10 % meilleurs étudiants de l’établissement."
+      ]
+    },
+    "iu": {
+      "desc": [
+        "⚡ J’ai suivi divers cours liés à l’intelligence artificielle : IA explicable, apprentissage graphique, vision par ordinateur, etc.",
+        "⚡ J’ai effectué un poste d’assistant de recherche, travaillant sur de nouveaux algorithmes en apprentissage graphique et science des réseaux.",
+        "⚡ J’étais également associé au département multimédia de l’université."
+      ]
+    }
+  },
+  "experience": {
+    "title": "Expérience",
+    "subtitle": "Expérience professionnelle, stages et bénévolat",
+    "description": "J’ai travaillé avec de nombreuses startups en tant que développeur ML/DL, designer et architecte logiciel. J’ai aussi collaboré avec des entreprises établies principalement en tant que développeur IA.",
+    "sections": {
+      "work": {
+        "title": "Expérience professionnelle",
+        "experiences": {
+          "0": { "description": "Amélioration des modèles de classement publicitaire sur le produit principal de TikTok. Expérience sur des architectures deux-tours comme DeepFM, Wide & Deep Learning, etc." },
+          "1": { "description": "Automatisation de produits de santé. Les projets visent à améliorer les processus et augmenter significativement les profits." },
+          "2": { "description": "Développement d’une application Android complète pour localiser bars et épiceries. J’ai aussi implémenté des algorithmes de détection faciale et d’extraction de texte depuis des images." },
+          "3": { "description": "Migration complète de l’application de Google vers Firebase. J’ai appris les méthodes efficaces de communication de données comme Retrofit et EventBus." }
+        }
+      },
+      "internships": {
+        "title": "Stages",
+        "experiences": {
+          "0": { "description": "Développement de nouvelles fonctionnalités pour le système de recommandation backend, notamment des algorithmes de classement pour des publicités vues par des centaines de millions de personnes." },
+          "1": { "description": "Prédiction des tarifs de fret à partir de données historiques. Objectifs : (1) moteur de prévision quotidien, (2) intégration d’une fonctionnalité explicative des variations saisonnières selon les régions." },
+          "2": { "description": "Modèle d’apprentissage supervisé pour analyser les séries temporelles des cours boursiers de 32 entreprises." }
+        }
+      },
+      "volunteerships": {
+        "title": "Bénévolat",
+        "experiences": {
+          "0": { "description": "Programme Google pour initier les étudiants à l’apprentissage automatique." },
+          "1": { "description": "Programme Microsoft pour promouvoir l’utilisation du cloud, notamment Azure, auprès des étudiants." },
+          "2": { "description": "Création d’un écosystème open source au sein de mon université et de la ville, avec organisation de hackathons basés sur les besoins locaux." },
+          "3": { "description": "Club de développeurs affilié à Google Developers. Développement de projets interdisciplinaires et organisation d’ateliers sur React, Flutter, etc." },
+          "4": { "description": "Contribution active à de nombreux projets open source : TensorFlow, Uber, Facebook, Google, Scikit-learn, Kiwix, Sympy, Python, NVLabs, Fossasia, etc." }
+        }
+      }
+    }
+  },
+  "projects": {
+    "title": "Projets",
+    "description": "Mes projets utilisent une grande variété d’outils technologiques modernes. Mon point fort est la création de projets de science des données et leur déploiement via des infrastructures cloud."
+  },
+  "publications": {
+    "title": "Publications",
+    "description": "Quelques-uns de mes articles, blogs et recherches publiés."
+  },
+  "contact": {
+    "contactSection": {
+      "title": "Contactez-moi",
+      "description": "Je suis disponible sur presque tous les réseaux sociaux. Envoyez-moi un message, je réponds sous 24h. Je peux vous aider en ML, IA, React, Android, Cloud et développement open source."
+    },
+    "blogSection": {
+      "title": "Articles",
+      "subtitle": "J’aime documenter certaines de mes expériences professionnelles ainsi que partager des connaissances techniques."
+    },
+    "addressSection": {
+      "title": "Adresse"
+    }
+  },
+  "certifications": {
+    "pageTitle": "Certifications"
+  },
+  "common": {
+    "visitWebsite": "Voir le site"
+  }
+}

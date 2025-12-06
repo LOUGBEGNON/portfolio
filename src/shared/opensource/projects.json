@@ -1,0 +1,137 @@
+{
+  "data": [
+    {
+      "id": "R_kgDOMwc_Og",
+      "name": "django_project_managment",
+      "createdAt": "2024-09-12T02:30:18Z",
+      "url": "https://github.com/LOUGBEGNON/django_project_managment",
+      "description": null,
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "CSS",
+          "iconifyClass": "logos-css-3"
+        },
+        {
+          "name": "JavaScript",
+          "iconifyClass": "logos-javascript"
+        },
+        {
+          "name": "SCSS",
+          "iconifyClass": "logos:github-icon"
+        },
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOOcf0Uw",
+      "name": "bird_detection_classification",
+      "createdAt": "2025-04-20T04:22:50Z",
+      "url": "https://github.com/LOUGBEGNON/bird_detection_classification",
+      "description": null,
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "Jupyter Notebook",
+          "iconifyClass": "logos-jupyter"
+        },
+        {
+          "name": "CSS",
+          "iconifyClass": "logos-css-3"
+        },
+        {
+          "name": "JavaScript",
+          "iconifyClass": "logos-javascript"
+        },
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOO09pyg",
+      "name": "chatbot_gpt_assistant",
+      "createdAt": "2025-06-02T22:56:36Z",
+      "url": "https://github.com/LOUGBEGNON/chatbot_gpt_assistant",
+      "description": null,
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOO31Sng",
+      "name": "chatbot_medical",
+      "createdAt": "2025-06-07T19:52:38Z",
+      "url": "https://github.com/LOUGBEGNON/chatbot_medical",
+      "description": null,
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "CSS",
+          "iconifyClass": "logos-css-3"
+        },
+        {
+          "name": "JavaScript",
+          "iconifyClass": "logos-javascript"
+        },
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOOXnpYg",
+      "name": "classification_image",
+      "createdAt": "2025-04-11T01:36:52Z",
+      "url": "https://github.com/LOUGBEGNON/classification_image",
+      "description": null,
+      "isFork": false,
+      "languages": [
+        {
+          "name": "TypeScript",
+          "iconifyClass": "logos-typescript-icon"
+        },
+        {
+          "name": "Jupyter Notebook",
+          "iconifyClass": "logos-jupyter"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOMuP5sQ",
+      "name": "ontology_data_project",
+      "createdAt": "2024-09-07T15:19:48Z",
+      "url": "https://github.com/LOUGBEGNON/ontology_data_project",
+      "description": "Un agent d'analyse de données fait avec OpenAI, Langchain et Python",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        }
+      ]
+    }
+  ],
+  "totalCount": 6
+}
